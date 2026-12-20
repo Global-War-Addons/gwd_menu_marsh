@@ -1,0 +1,11 @@
+<string_table>
+  <string id="st_gwd_loading_marsh">
+    <text>Тихая топь</text>
+  </string>
+  <string id="st_gwd_loading_marsh_desc">
+    <text>Старая паромная пристань среди затопленных низин.</text>
+  </string>
+  <string id="st_gwd_loading_marsh_ready">
+    <text>Нажмите любую клавишу</text>
+  </string>
+</string_table>

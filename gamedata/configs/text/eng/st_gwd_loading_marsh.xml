@@ -1,0 +1,11 @@
+<string_table>
+  <string id="st_gwd_loading_marsh">
+    <text>Silent Marsh</text>
+  </string>
+  <string id="st_gwd_loading_marsh_desc">
+    <text>An old ferry landing amid flooded lowlands.</text>
+  </string>
+  <string id="st_gwd_loading_marsh_ready">
+    <text>Press any key</text>
+  </string>
+</string_table>

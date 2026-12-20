@@ -1,0 +1,32 @@
+<w>
+  <layer x="0" y="0" width="1024" height="768" stretch="1">
+    <texture r="255" g="255" b="255">ui\gwd_loading_marsh\scene</texture>
+  </layer>
+  <layer x="668" y="269" width="110" height="82" stretch="1" pulse_ms="5600">
+    <texture r="255" g="255" b="255">ui\gwd_loading_marsh\glow</texture>
+  </layer>
+  <layer x="248" y="555" width="509" height="34">
+    <text r="172" g="210" b="192" font="letterica25" align="l" vert_align="c">st_gwd_loading_marsh</text>
+  </layer>
+  <layer x="248" y="607" width="463" height="36" bind="level">
+    <text r="243" g="235" b="222" font="letterica25" align="l" vert_align="c" />
+  </layer>
+  <layer x="711" y="607" width="65" height="36" bind="percent">
+    <text r="172" g="210" b="192" font="letterica25" align="r" vert_align="c" />
+  </layer>
+  <layer x="248" y="650" width="528" height="24" stretch="1">
+    <texture r="255" g="255" b="255">ui\gwd_loading_marsh\track</texture>
+  </layer>
+  <layer x="248" y="650" width="528" height="24" stretch="1" bind="progress">
+    <texture r="255" g="255" b="255">ui\gwd_loading_marsh\fill</texture>
+  </layer>
+  <layer x="248" y="650" width="528" height="24" stretch="1">
+    <texture r="255" g="255" b="255">ui\gwd_loading_marsh\bezel</texture>
+  </layer>
+  <layer x="248" y="685" width="528" height="34" when="loading" bind="phase">
+    <text r="243" g="235" b="222" font="letterica18" align="l" vert_align="c" />
+  </layer>
+  <layer x="248" y="685" width="528" height="34" when="ready" pulse_ms="2200">
+    <text r="172" g="210" b="192" font="letterica18" align="l" vert_align="c">st_gwd_loading_marsh_ready</text>
+  </layer>
+</w>
